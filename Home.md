@@ -1,3 +1,3 @@
 # DZ CLOUD Gaming
 DZ CLOUD Gaming is a open source Cloud Gaming Project with is developed and published by DZ CLOUD Inc. The first alpha has launched 
-on 16. July 2022.
+on 16. July 2022. The project was untouched for several months and now the big 1.4 update came in the frontend. Some new services have been added. The first service is the new App Stroe from dz-cloud, which is currently available at https://dz-cloud.de/app_store/index.html. The second service is a school service designed to make learning easier. All videos, images, materials and more are free to watch. The service can be reached at https://www.dz-cloud.de/simple_school/.
